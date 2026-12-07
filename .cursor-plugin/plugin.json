@@ -1,0 +1,22 @@
+{
+  "name": "productbridge",
+  "displayName": "ProductBridge",
+  "version": "1.0.0",
+  "description": "Work with your ProductBridge workspace from the editor: search customer feedback, update the roadmap, and write changelog posts and help-center articles for what you ship.",
+  "author": {
+    "name": "ProductBridge",
+    "email": "help@productbridge.io"
+  },
+  "homepage": "https://productbridge.io",
+  "repository": "https://github.com/jarugurohith/productbridge-cursor-connector",
+  "license": "MIT",
+  "keywords": [
+    "customer-feedback",
+    "product-feedback",
+    "roadmap",
+    "changelog",
+    "help-center",
+    "product-management"
+  ],
+  "logo": "assets/logo.svg"
+}
