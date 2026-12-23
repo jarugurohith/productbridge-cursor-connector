@@ -110,6 +110,16 @@ Tools marked **write** change data in your workspace. Content they create or cha
 | `update_help_article` | write | Update a help-center article. Only the fields you pass change. |
 | `delete_help_article` | write | Soft-delete a help-center article. |
 
+### Support inbox
+
+Read-only. The agent can read support conversations but cannot reply, resolve or reassign them. Needs a plan that includes Support.
+
+| Tool | Access | What it does |
+|---|---|---|
+| `list_support_conversations` | read | List support conversations with optional filters and cursor paging. |
+| `get_support_conversation` | read | Get one support conversation in full: status, priority, contact, assignee and labels. |
+| `list_support_messages` | read | List the messages in a support conversation, with internal notes flagged. |
+
 ## Try it
 
 - "What are customers asking for about SSO in ProductBridge? Summarize the top requests and their vote counts."
